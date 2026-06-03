@@ -1,0 +1,11 @@
+services:
+  - type: worker
+    name: gg-custom-bot
+    runtime: docker
+    envVars:
+      - key: BOT_TOKEN
+        sync: false   # Lo isi manual di dashboard Render
+    disk:
+      name: bot-temp
+      mountPath: /tmp
+      sizeGB: 5
